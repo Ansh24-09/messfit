@@ -9,7 +9,7 @@ A fitness tracker for hostel students to plan workouts by weekday and log mess m
 - **Accounts and roles:** student, coach and admin access with protected routes (JWT).
 - **Weekly workout planner:** assign exercises to each day of the week (e.g. Monday chest, Wednesday legs).
 - **Daily workout log:** open a day's planned exercises and record sets, reps and weights, with history and personal bests.
-- **Meal log:** log meals from a shared mess menu maintained by admins.
+- **Meal manager:** plan and log daily meals from a mess menu maintained by admins.
 - **AI meal parsing:** the Gemini API turns text like "2 rotis, dal and curd" into food items with estimated nutrition, which the student confirms before saving.
 - **Progress dashboard:** weekly workouts, protein intake and streaks.
 
