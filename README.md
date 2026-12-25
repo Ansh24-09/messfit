@@ -43,7 +43,11 @@ messfit/
 └── README.md
 ```
 
-## Running the backend locally
+## Setup — coming soon
+
+Full setup steps arrive with the React app. For now, only the backend skeleton runs locally.
+
+### Running the backend locally
 
 ```bash
 cd backend
