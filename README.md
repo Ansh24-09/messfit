@@ -38,7 +38,7 @@ A fitness tracker for hostel students to plan workouts by weekday and log mess m
 
 ```
 messfit/
-├── frontend/   # React + Tailwind app (set up in Week 2)
+├── frontend/   # Static landing page (React + Tailwind app from Week 2)
 ├── backend/    # FastAPI app
 └── README.md
 ```
@@ -57,4 +57,4 @@ Then open http://127.0.0.1:8000/health.
 
 ## Status
 
-Week 1: project brief, repo setup. Implementation starts in Week 2.
+Week 1: project brief, repo setup, landing page. Implementation starts in Week 2.

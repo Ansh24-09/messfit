@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MessFit: workouts and mess meals for hostel students</title>
+  <meta name="description" content="A fitness tracker for hostel students to plan workouts by weekday and log mess meals in plain language. Currently in development.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f4b41a'/%3E%3Cpath d='M7 23V9l9 9 9-9v14' fill='none' stroke='%23182b3a' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="bar">
+        <span class="logo">MessFit</span>
+        <a href="https://github.com/Ansh24-09/messfit">Code on GitHub</a>
+      </div>
+      <h1><span>Plan your lifts by weekday.</span> <span>Log mess food in your own words.</span></h1>
+      <p class="lede">MessFit is a fitness tracker for students who live in hostels, eat from the mess and train at the campus gym. It is in development, so there is nothing to sign up for yet.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap board" aria-labelledby="week-title">
+      <div class="board-head">
+        <h2 id="week-title">A week on one board</h2>
+        <p>Sample plan</p>
+      </div>
+      <ol class="week">
+        <li><h3>Mon</h3><p class="lift">Chest</p><p>Bench press, push-ups</p></li>
+        <li><h3>Tue</h3><p class="lift">Back</p><p>Rows, lat pulldown</p></li>
+        <li><h3>Wed</h3><p class="lift">Legs</p><p>Squats, lunges</p></li>
+        <li class="rest"><h3>Thu</h3><p class="lift">Rest</p><p>Meals only</p></li>
+        <li><h3>Fri</h3><p class="lift">Shoulders</p><p>Overhead press, raises</p></li>
+        <li><h3>Sat</h3><p class="lift">Arms</p><p>Curls, dips</p></li>
+        <li class="rest"><h3>Sun</h3><p class="lift">Rest</p><p>Meals only</p></li>
+      </ol>
+      <p class="note">Each day will open with the exercises you assigned to it, ready for sets, reps and weights.</p>
+    </section>
+
+    <section class="wrap meal" aria-labelledby="meal-title">
+      <div>
+        <h2 id="meal-title">Type what was on the plate</h2>
+        <p>The planned meal log will use the Gemini API to split a sentence into food items and estimate their nutrition. You check the list before anything is saved.</p>
+      </div>
+      <figure>
+        <blockquote>2 rotis, dal and curd</blockquote>
+        <ul class="plate" aria-label="Food items found in the sentence">
+          <li>Roti <span>2</span></li>
+          <li>Dal <span>1</span></li>
+          <li>Curd <span>1</span></li>
+        </ul>
+        <figcaption>Example of how an entry would be read</figcaption>
+      </figure>
+    </section>
+
+    <section class="wrap" aria-labelledby="planned-title">
+      <h2 id="planned-title">Planned features</h2>
+      <dl class="planned">
+        <div><dt>Weekly workout planner</dt><dd>Assign exercises to each day of the week.</dd></div>
+        <div><dt>Daily workout log</dt><dd>Record sets, reps and weights, with history and personal bests.</dd></div>
+        <div><dt>Meal manager</dt><dd>Plan and log meals from a mess menu that admins maintain.</dd></div>
+        <div><dt>Progress dashboard</dt><dd>See weekly workouts, protein intake and streaks.</dd></div>
+        <div><dt>Student, coach and admin accounts</dt><dd>Coaches can comment on the logs students choose to share.</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>MessFit gives general wellness information only. It is not medical advice.</p>
+      <p>Planned stack: React, Tailwind CSS, FastAPI and PostgreSQL.</p>
+    </div>
+  </footer>
+</body>
+</html>
