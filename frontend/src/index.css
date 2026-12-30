@@ -1,1 +1,34 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/anek-latin/standard.css';
 
+@theme {
+  --color-ink: #182b3a;
+  --color-ink-soft: #465867;
+  --color-turmeric: #f4b41a;
+  --color-steel: #e6ebee;
+  --color-steel-line: #b4c0c8;
+  --color-plate: #f8fafb;
+
+  --font-sans: 'Anek Latin Variable', system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-steel font-sans text-lg text-ink;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-bold font-stretch-85% leading-tight text-balance;
+  }
+
+  :focus-visible {
+    @apply outline-3 outline-offset-4 outline-current;
+  }
+}
+
+/* Shared page width, so every section lines up with the navbar */
+@utility wrap {
+  @apply mx-auto w-full max-w-6xl px-5;
+}
