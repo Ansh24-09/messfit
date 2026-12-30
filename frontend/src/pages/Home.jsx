@@ -43,7 +43,7 @@ export default function Home() {
       <title>MessFit: workouts and mess meals for hostel students</title>
 
       <Hero
-        headline={'Plan your lifts by weekday.\nLog mess food in your own words.'}
+        headline={['Plan your lifts by weekday.', 'Log mess food in your own words.']}
         subheadline="MessFit is a fitness tracker for students who live in hostels, eat from the mess and train at the campus gym. It is still being built."
         cta={{ label: 'Look at the dashboard', to: '/dashboard' }}
         image={{ src: messTray, alt: 'A steel mess tray with rotis, rice, dal, curd and a green sabzi' }}
