@@ -38,14 +38,24 @@ A fitness tracker for hostel students to plan workouts by weekday and log mess m
 
 ```
 messfit/
-├── frontend/   # Static landing page (React + Tailwind app from Week 2)
+├── frontend/   # React + Tailwind app (Vite)
 ├── backend/    # FastAPI app
 └── README.md
 ```
 
-## Setup — coming soon
+## Setup
 
-Full setup steps arrive with the React app. For now, only the backend skeleton runs locally.
+### Running the frontend locally
+
+Needs Node.js 20.19 or newer.
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Then open http://localhost:5173. More in [frontend/README.md](frontend/README.md).
 
 ### Running the backend locally
 
@@ -61,4 +71,5 @@ Then open http://127.0.0.1:8000/health.
 
 ## Status
 
-Week 1: project brief, repo setup, landing page. Implementation starts in Week 2.
+- Week 1: project brief, repo setup, landing page.
+- Week 2: React app with shared components and placeholder pages for Home, Dashboard, About and Log in.
